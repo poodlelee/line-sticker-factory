@@ -1,0 +1,28 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# ===== Gradio =====
+.gradio/
+gradio_workspace/
+
+# ===== Playwright / Browser Profile =====
+playwright_line_profile/
+
+# ===== Runtime Data =====
+server_data/
+server_downloads/
+server_temp_uploads/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Build / Output =====
+*.zip
+*.log

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+playwright
+gradio
+opencv-python-headless
+numpy
+pillow
+requests
+rembg
+# zrok 需另外手動安裝並加入環境變數
+python-dotenv>=1.0.0
