@@ -1,0 +1,1 @@
+{"detail":[{"type":"value_error","loc":["body","files",0],"msg":"Value error, Expected UploadFile, received: <class 'str'>","input":"1112.png","ctx":{"error":{}}}]}

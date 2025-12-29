@@ -1,28 +1,36 @@
-# ===== Python =====
+# python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.env
+*.log
+
+# venv/conda local
 .venv/
 venv/
+.env
+.env.*
+!.env.example
 
-# ===== Gradio =====
-.gradio/
+# runtime data (do not commit)
+data/
 gradio_workspace/
-
-# ===== Playwright / Browser Profile =====
-playwright_line_profile/
-
-# ===== Runtime Data =====
 server_data/
 server_downloads/
 server_temp_uploads/
+user_profile_data/
+playwright_line_profile*/
+*.db
 
-# ===== OS =====
+# playwright
+.playwright/
+playwright/.cache/
+
+# OS
 .DS_Store
 Thumbs.db
 
-# ===== Build / Output =====
-*.zip
-*.log
+# build
+dist/
+build/
+*.egg-info/
